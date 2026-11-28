@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg" alt="RatLabs · RatVault" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · RatVault" width="100%"></a>
 
-![python](https://img.shields.io/badge/python-pipeline-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=python&logoColor=39d353)
-![llm](https://img.shields.io/badge/llm-optional-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
-![obsidian](https://img.shields.io/badge/obsidian-ready-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=obsidian&logoColor=39d353)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+![python](https://img.shields.io/badge/python-pipeline-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
+![llm](https://img.shields.io/badge/llm-optional-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
+![obsidian](https://img.shields.io/badge/obsidian-ready-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=obsidian&logoColor=7aa2f7)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
 
 </div>
 
@@ -350,7 +350,7 @@ MIT, © labrat. Built for fast, local, private knowledge work.
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202611281514" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
