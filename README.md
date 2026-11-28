@@ -1,4 +1,15 @@
 <div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg" alt="RatLabs · RatVault" width="100%"></a>
+
+![python](https://img.shields.io/badge/python-pipeline-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=python&logoColor=39d353)
+![llm](https://img.shields.io/badge/llm-optional-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+![obsidian](https://img.shields.io/badge/obsidian-ready-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=obsidian&logoColor=39d353)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
+<div align="center">
   <img src="dashboard/logo-256.png" alt="RatVault" width="180">
   <h1>RatVault</h1>
   <p><strong>Your local, private, LLM-optional knowledge wiki.</strong></p>
@@ -18,11 +29,11 @@
 
 ## Why RatVault
 
-- **Indexing without a model.** Python-only pipeline turns your inbox into a wiki. No API key, no Ollama, no internet. Add an LLM later if you want richer summaries — never required.
-- **Compounding, not fetching.** Inspired by Karpathy's "persistent, compounding knowledge artifact" pattern. Your vault is computed once and kept current — not re-derived on every query.
+- **Indexing without a model.** Python-only pipeline turns your inbox into a wiki. No API key, no Ollama, no internet. Add an LLM later if you want richer summaries, never required.
+- **Compounding, not fetching.** Inspired by Karpathy's "persistent, compounding knowledge artifact" pattern. Your vault is computed once and kept current, not re-derived on every query.
 - **Plain markdown, plain folders.** `Notes/` is regular markdown with YAML frontmatter. Open it directly in **Obsidian** as a vault. No lock-in.
 - **Local first.** Runs on your machine. Your data never leaves it unless you point a cloud provider at it.
-- **Multi-provider chat.** Ollama, OpenAI, Anthropic, OpenRouter — pick per session. Encrypted-at-rest API keys with master password.
+- **Multi-provider chat.** Ollama, OpenAI, Anthropic, OpenRouter, pick per session. Encrypted-at-rest API keys with master password.
 - **Mobile too.** Full pipeline runs in Termux on Android.
 
 ---
@@ -72,7 +83,7 @@ python serve.py
 
 Open **http://localhost:8055**.
 
-That's it. No config required for indexing — drop a `.md`, `.pdf`, image, or video into `inbox/` from the dashboard, click **⚙ Reindex Inbox**, and a wiki entry appears in `Notes/`.
+That's it. No config required for indexing, drop a `.md`, `.pdf`, image, or video into `inbox/` from the dashboard, click **⚙ Reindex Inbox**, and a wiki entry appears in `Notes/`.
 
 ### 3. (Optional) Plug in a local model
 
@@ -82,7 +93,7 @@ For richer auto-tagging, summaries, and chat, install [Ollama](https://ollama.co
 # Recommended for vault enrichment + chat (best balance of quality + speed)
 ollama pull mistral:7b-instruct
 
-# Faster but lighter — good for quick edits and small machines
+# Faster but lighter: good for quick edits and small machines
 ollama pull phi3:mini
 
 # If your vault is mostly code/scrapers
@@ -96,7 +107,7 @@ Then in the dashboard:
 3. Model → click ↻ Fetch and pick `mistral:7b-instruct`
 4. Save & Apply
 
-Indexing now overlays LLM-generated summaries and tags on top of the deterministic baseline. Chat hits your local model — no cloud, no key.
+Indexing now overlays LLM-generated summaries and tags on top of the deterministic baseline. Chat hits your local model, no cloud, no key.
 
 > **Recommendation:** start with `mistral:7b-instruct`. It produces clean prose summaries and accurate tags for general notes. Switch to `deepseek-coder:6.7b` if your vault is dominated by code.
 
@@ -117,7 +128,7 @@ The footer shows `🔒 VAULT LOCKED` (red) when keys are encrypted but not unloc
 
 1. Open Obsidian → "Open folder as vault" → pick the `Notes/` directory
 2. Wikilinks (`[[other-slug]]`) and frontmatter render natively
-3. Edit in Obsidian or the RatVault dashboard — both work on the same files
+3. Edit in Obsidian or the RatVault dashboard, both work on the same files
 
 ---
 
@@ -127,15 +138,15 @@ Run the full RatVault pipeline on Android. No root.
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-chat.jpg" width="240" alt="RatVault mobile — Chat"><br><sub><b>Chat</b> — local or cloud LLM, vault-aware</sub></td>
-    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-vault.jpg" width="240" alt="RatVault mobile — Vault"><br><sub><b>Vault</b> — wiki + inbox, tagged notes</sub></td>
-    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-profile.jpg" width="240" alt="RatVault mobile — Profile"><br><sub><b>Profile</b> — stats, activity, reindex</sub></td>
+    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-chat.jpg" width="240" alt="RatVault mobile, Chat"><br><sub><b>Chat</b>, local or cloud LLM, vault-aware</sub></td>
+    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-vault.jpg" width="240" alt="RatVault mobile, Vault"><br><sub><b>Vault</b>, wiki + inbox, tagged notes</sub></td>
+    <td align="center" width="33%"><img src="assets/images/screenshots/mobile-profile.jpg" width="240" alt="RatVault mobile, Profile"><br><sub><b>Profile</b>, stats, activity, reindex</sub></td>
   </tr>
 </table>
 
 ### Requirements
 
-- **[Termux](https://f-droid.org/en/packages/com.termux/)** — install from F-Droid (the Play Store version is outdated)
+- **[Termux](https://f-droid.org/en/packages/com.termux/)**: install from F-Droid (the Play Store version is outdated)
 - Android **7.0+**
 - ~500 MB free storage
 
@@ -170,23 +181,23 @@ pip install -r requirements.txt
 python serve.py
 ```
 
-Open **http://localhost:8055** in your phone's browser. The dashboard is fully responsive — bottom tab bar with Chat / Vault / Profile / Config.
+Open **http://localhost:8055** in your phone's browser. The dashboard is fully responsive, bottom tab bar with Chat / Vault / Profile / Config.
 
 ### 4. Install as a PWA (recommended)
 
-RatVault is a Progressive Web App. Install it to your home screen so it launches like a native app — full-screen, no browser chrome, with its own icon.
+RatVault is a Progressive Web App. Install it to your home screen so it launches like a native app, full-screen, no browser chrome, with its own icon.
 
 **Chrome / Edge / Brave (Android):**
 1. Open `http://localhost:8055`
 2. Tap the **⋮** menu (top-right)
 3. Tap **Install app** (or **Add to Home screen**)
-4. Confirm — RatVault appears on your launcher
+4. Confirm, RatVault appears on your launcher
 
-**Safari (iOS) — for LAN use from iPhone/iPad:**
+**Safari (iOS), for LAN use from iPhone/iPad:**
 1. Open the dashboard URL
 2. Tap the **Share** button
 3. Tap **Add to Home Screen**
-4. Confirm — RatVault icon appears
+4. Confirm, RatVault icon appears
 
 After install, launch RatVault from the home-screen icon. Termux must be running with `python serve.py` for the app to load. Tip: keep the Termux session alive in the background using `termux-wake-lock`.
 
@@ -201,7 +212,7 @@ To add files from elsewhere on your phone, use **Profile → Picture** for media
 python ingest.py --provider none
 ```
 
-You get full deterministic frontmatter (title, slug, tags from your input file), media routed to `assets/`, and clean wiki entries — all on your phone, all offline.
+You get full deterministic frontmatter (title, slug, tags from your input file), media routed to `assets/`, and clean wiki entries, all on your phone, all offline.
 
 ### 6. Cloud chat from mobile
 
@@ -258,7 +269,7 @@ Compatible with Obsidian, marked, pandoc, and any markdown renderer.
 
 | Provider   | Needs key | Local? | Best for |
 |------------|-----------|--------|----------|
-| `none`     | no        | n/a    | Pure deterministic indexing — no model at all |
+| `none`     | no        | n/a    | Pure deterministic indexing, no model at all |
 | `ollama`   | no        | yes    | Recommended local default; `mistral:7b-instruct` |
 | `openai`   | yes       | no     | Highest-quality enrichment + vision chat |
 | `anthropic`| yes       | no     | Long-context summaries (`claude-haiku-4-5`) |
@@ -285,7 +296,7 @@ Compatible with Obsidian, marked, pandoc, and any markdown renderer.
 RatVault/
 ├── inbox/                  # drop sources here (gitignored, append-only)
 │   └── .archive/           # auto-archived after successful indexing
-├── Notes/                  # the wiki — plain markdown, Obsidian-compatible
+├── Notes/                  # the wiki, plain markdown, Obsidian-compatible
 ├── assets/
 │   ├── images/<slug>/      # extracted from inbox media
 │   ├── pdfs/<slug>/
@@ -333,4 +344,14 @@ RatVault/
 
 ## License
 
-MIT — © labrat. Built for fast, local, private knowledge work.
+MIT, © labrat. Built for fast, local, private knowledge work.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
