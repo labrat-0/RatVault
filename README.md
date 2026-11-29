@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · RatVault" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg?v=202611290837" alt="RatLabs · RatVault" width="100%"></a>
 
 ![python](https://img.shields.io/badge/python-pipeline-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
 ![llm](https://img.shields.io/badge/llm-optional-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
@@ -350,7 +350,7 @@ MIT, © labrat. Built for fast, local, private knowledge work.
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202611281514" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202611290837" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
