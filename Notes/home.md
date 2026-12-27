@@ -118,7 +118,7 @@ Manage providers and models in the **Config** tab of the dashboard, or in `confi
 ## 🔗 Quick Links
 
 - 🌐 **Dashboard:** http://localhost:8055
-- 🏗 **Architecture:** see `CLAUDE.md` in the repo root
+- 🏗 **Architecture:** see `AGENTS.md` in the repo root
 - 📝 **Page template:** `readme-structure.md`
 - 💻 **Source:** [github.com/labrat-0/RatVault](https://github.com/labrat-0/RatVault)
 
