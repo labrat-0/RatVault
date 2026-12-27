@@ -1,29 +1,30 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · RatVault" width="100%"></a>
+<a href="https://github.com/labrat-0/RatVault"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/hero.svg?v=202612271" alt="RatVault: Drop sources in. Get a linked wiki out." width="100%"></a>
 
-![python](https://img.shields.io/badge/python-pipeline-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
-![llm](https://img.shields.io/badge/llm-optional-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
-![obsidian](https://img.shields.io/badge/obsidian-ready-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=obsidian&logoColor=7aa2f7)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
+![python](https://img.shields.io/badge/python-pipeline-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=python&logoColor=edf3fb)
+![llm](https://img.shields.io/badge/llm-optional-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
+![obsidian](https://img.shields.io/badge/obsidian-ready-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=obsidian&logoColor=edf3fb)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
 
 </div>
 
-<div align="center">
-  <img src="dashboard/logo-256.png" alt="RatVault" width="180">
-  <h1>RatVault</h1>
-  <p><strong>Your local, private, LLM-optional knowledge wiki.</strong></p>
-  <p><em>Drop sources in. Get a structured, queryable, cross-referenced wiki out.</em></p>
-  <p>
-    <a href="#-desktop"><img src="https://img.shields.io/badge/Desktop-Linux%20%7C%20macOS%20%7C%20Windows-3da26f?style=flat-square"></a>
-    <a href="#-mobile-termux"><img src="https://img.shields.io/badge/Mobile-Termux%20%2B%20Android-3da26f?style=flat-square"></a>
-    <img src="https://img.shields.io/badge/Indexing-Python%20first-3da26f?style=flat-square">
-    <img src="https://img.shields.io/badge/LLM-optional-666?style=flat-square">
-    <img src="https://img.shields.io/badge/Obsidian-compatible-666?style=flat-square">
-  </p>
-</div>
+<h1 align="center">RatVault</h1>
 
-![intro](assets/images/rat-vault-intro-site.png)
+<p align="center"><b>Your local, private, LLM-optional knowledge wiki.</b></p>
+
+<p align="center">
+<a href="#why-ratvault"><b>Why</b></a> ·
+<a href="#how-it-works"><b>How it works</b></a> ·
+<a href="#desktop"><b>Desktop</b></a> ·
+<a href="#mobile-termux"><b>Mobile</b></a> ·
+<a href="#cli"><b>CLI</b></a> ·
+<a href="#security"><b>Security</b></a>
+</p>
+
+---
+
+<p align="center"><img src="assets/images/rat-vault-intro-site.png" alt="RatVault running in the browser" width="100%"></p>
 
 ---
 
@@ -59,7 +60,7 @@ If the LLM call fails or no provider is set, the deterministic baseline still wr
 
 ---
 
-## 🖥 Desktop
+## Desktop
 
 ### Requirements
 
@@ -132,7 +133,7 @@ The footer shows `🔒 VAULT LOCKED` (red) when keys are encrypted but not unloc
 
 ---
 
-## 📱 Mobile (Termux)
+## Mobile (Termux)
 
 Run the full RatVault pipeline on Android. No root.
 
@@ -350,7 +351,7 @@ MIT, © labrat. Built for fast, local, private knowledge work.
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202611290858" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202612271" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
