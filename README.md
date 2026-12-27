@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/labrat-0/RatVault"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/hero.svg?v=202612271" alt="RatVault: Drop sources in. Get a linked wiki out." width="100%"></a>
+<a href="https://github.com/labrat-0/RatVault"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault@a322c9f0c68b2c87ec4a6134c736f9cadc7e129e/.github/hero.svg" alt="RatVault: Drop sources in. Get a linked wiki out." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/badges.svg?v=1" alt="python: pipeline, llm: optional, obsidian: ready, ratlabs: lab" width="617"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault@a322c9f0c68b2c87ec4a6134c736f9cadc7e129e/.github/badges.svg" alt="python: pipeline, llm: optional, obsidian: ready, ratlabs: lab" width="617"></a>
 
 </div>
 
@@ -348,7 +348,7 @@ MIT, © labrat. Built for fast, local, private knowledge work.
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/ratlabs-footer.svg?v=202612271" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault@a322c9f0c68b2c87ec4a6134c736f9cadc7e129e/.github/ratlabs-footer.svg" alt="Look within. Within is the fountain of good. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
