@@ -2,10 +2,7 @@
 
 <a href="https://github.com/labrat-0/RatVault"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/hero.svg?v=202612271" alt="RatVault: Drop sources in. Get a linked wiki out." width="100%"></a>
 
-![python](https://img.shields.io/badge/python-pipeline-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=python&logoColor=edf3fb)
-![llm](https://img.shields.io/badge/llm-optional-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-![obsidian](https://img.shields.io/badge/obsidian-ready-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=obsidian&logoColor=edf3fb)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault/main/.github/badges.svg?v=1" alt="python: pipeline, llm: optional, obsidian: ready, ratlabs: lab" width="617"></a>
 
 </div>
 
